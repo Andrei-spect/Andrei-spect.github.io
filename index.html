@@ -206,7 +206,78 @@ a{color:inherit}
 .stara li:last-child{border-bottom:1px solid var(--line)}
 .stara b{font-weight:650}
 .stara span{color:var(--soft)}
-.others{padding-bottom:24px;color:var(--soft)}
+
+/* ---------- cartões dos projetos ---------- */
+.cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;padding-bottom:96px}
+.card{grid-column:span 2;position:relative;display:flex;flex-direction:column;min-width:0;border-radius:22px;overflow:hidden;background:var(--raise);border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.75,.2,1), box-shadow .35s ease, border-color .35s ease}
+.card:nth-child(4){grid-column:2 / span 2}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 34px 60px -30px rgba(8,6,30,.65);border-color:color-mix(in srgb, var(--acc) 55%, var(--line))}
+.cover{position:relative;aspect-ratio:16/10;overflow:hidden;background:#141331}
+.cover svg,.cover img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.75,.2,1)}
+.card:hover .cover svg,.card:hover .cover img{transform:scale(1.06)}
+.cover text{font-family:var(--text)}
+.cover-lk::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 62% 42%, rgba(243,201,105,.12) 0, rgba(6,9,22,0) 26%, rgba(6,9,22,.72) 70%);transition:opacity .5s ease}
+.card:hover .cover-lk::after{opacity:.35}
+.cv-float{animation:float 4s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-5px)}}
+.cv-beam{transform-box:view-box;transform-origin:160px 136px;transform:rotate(-7deg);transition:transform .9s cubic-bezier(.3,1.5,.5,1)}
+.card:hover .cv-beam{transform:rotate(0)}
+.cv-check{transition:opacity .4s ease}
+.card-body{flex:1;display:flex;flex-direction:column;align-items:center;text-align:center;padding:22px 22px 26px}
+.card-tag{font-size:.76rem;font-weight:650;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.card h3{font-size:1.75rem;font-weight:700;letter-spacing:-.01em;margin-top:6px}
+.card-desc{color:var(--soft);font-size:.98rem;line-height:1.5;margin:10px 0 22px;max-width:34ch}
+.card-btn{margin-top:auto;font:inherit;font-weight:650;font-size:.95rem;border:0;border-radius:999px;padding:12px 28px;background:var(--acc);color:var(--acc-ink);cursor:pointer;transition:transform .2s ease, filter .2s ease}
+.card-btn::after{content:"";position:absolute;inset:0;border-radius:22px}
+.card:hover .card-btn{filter:brightness(1.08);transform:scale(1.04)}
+.card-btn:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+
+/* ---------- painel com os detalhes do projeto ---------- */
+.sheet{position:fixed;inset:0;z-index:30;display:grid;place-items:center}
+.sheet-back{position:absolute;inset:0;background:rgba(8,6,24,.62);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:fade-in .3s ease}
+.sheet-panel{position:relative;width:min(1160px, calc(100% - 32px));max-height:calc(100% - 40px);overflow:auto;overscroll-behavior:contain;border-radius:24px;background:var(--bg);border:1px solid var(--line);box-shadow:0 40px 100px -30px rgba(0,0,0,.7);animation:sheet-up .45s cubic-bezier(.2,.8,.2,1)}
+.sheet-panel:focus{outline:none}
+.sheet-top{position:sticky;top:0;z-index:5;height:0;display:flex;justify-content:flex-end}
+.sheet-x{margin:14px 14px 0 0;width:44px;height:44px;flex:none;border-radius:50%;border:1px solid var(--line);background:var(--raise);color:var(--ink);font:inherit;font-size:1.5rem;line-height:1;cursor:pointer;box-shadow:0 10px 24px -12px rgba(8,6,30,.6)}
+.sheet-x:hover{background:var(--ink);color:var(--bg)}
+.detail .pc,.detail .pair,.detail .self{padding-top:72px}
+.detail .lk{padding-top:72px}
+.pair.solo{grid-template-columns:minmax(0,1fr);max-width:820px}
+html.sheet-open{overflow:hidden}
+html.sheet-open .dock{visibility:hidden}
+html.sheet-open .buddy{z-index:31}
+@keyframes fade-in{from{opacity:0}}
+@keyframes sheet-up{from{opacity:0;transform:translateY(40px) scale(.98)}to{opacity:1;transform:none}}
+@media (max-width:980px){
+  .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .card,.card:nth-child(4){grid-column:span 1}
+  .card:last-child{grid-column:1 / -1;justify-self:center;width:calc(50% - 12px)}
+}
+@media (max-width:640px){
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .card:last-child{width:auto;justify-self:stretch}
+  .sheet{place-items:end center}
+  .sheet-panel{width:100%;max-height:calc(100% - 20px);border-radius:22px 22px 0 0;border-bottom:0}
+  .detail .pc,.detail .pair,.detail .self,.detail .lk{padding-top:64px}
+}
+
+/* ---------- este portfólio, com o mapa da própria página ---------- */
+.band-self{background:radial-gradient(45% 60% at 78% 50%, color-mix(in srgb, var(--teal) calc(var(--glow) * .9), transparent), transparent 72%),radial-gradient(40% 55% at 12% 40%, color-mix(in srgb, var(--violet) calc(var(--glow) * .7), transparent), transparent 72%)}
+.self{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px;align-items:center;padding-block:24px 96px}
+.self h3{font-size:clamp(2rem,3.6vw,2.6rem);font-weight:750;letter-spacing:-.02em}
+.self .story{font-size:1.08rem;margin-top:16px}
+.map{margin:0;justify-self:center;width:min(100%,300px)}
+.map-frame{border-radius:16px;background:var(--raise);border:1px solid var(--line);overflow:hidden;box-shadow:0 30px 60px -30px rgba(8,6,30,.6)}
+.map-bar{display:flex;align-items:center;gap:5px;padding:9px 12px;border-bottom:1px solid var(--line);font-size:.72rem;color:var(--soft)}
+.map-bar i{flex:none;width:8px;height:8px;border-radius:50%;background:var(--line)}
+.map-bar span{margin-left:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.map-page{position:relative;height:380px;margin:10px;overflow:hidden;border-radius:8px}
+.map-page a{position:absolute;left:0;right:0;border-radius:6px;display:flex;align-items:center;padding:0 10px;font-size:.72rem;font-weight:650;line-height:1;text-decoration:none;color:#FFFFFF;background:var(--b);overflow:hidden;transition:filter .2s ease}
+.map-page a:hover{filter:brightness(1.18)}
+.map-page a.tiny{font-size:0}
+.map-view{position:absolute;left:0;right:0;border:2px solid #FFFFFF;border-radius:7px;box-shadow:0 0 0 2px var(--violet),0 0 0 9999px rgba(10,8,30,.42);pointer-events:none}
+.map-view span{position:absolute;right:4px;bottom:4px;font-size:.64rem;font-weight:700;padding:2px 7px;border-radius:999px;background:#FFFFFF;color:#17163A;white-space:nowrap}
+.map figcaption{font-size:.86rem;color:var(--soft);margin-top:12px;text-align:center}
 
 /* ---------- stack ---------- */
 .tools{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:36px 24px;padding-bottom:96px}
@@ -269,7 +340,8 @@ a{color:inherit}
 .bd-face{transform-box:view-box;transform-origin:60px 35px;transition:opacity .25s ease, transform .3s ease}
 .buddy[data-app] .bd-face{opacity:0;transform:scale(.6)}
 .bd-app{opacity:0;transform-box:view-box;transform-origin:60px 35px;transform:scale(.15);transition:opacity .3s ease, transform .5s cubic-bezier(.2,.9,.25,1.1)}
-.buddy[data-app="pc"] .bd-app-pc,.buddy[data-app="lk"] .bd-app-lk,.buddy[data-app="cal"] .bd-app-cal,.buddy[data-app="tools"] .bd-app-tools{opacity:1;transform:none}
+.buddy[data-app="pc"] .bd-app-pc,.buddy[data-app="lk"] .bd-app-lk,.buddy[data-app="cal"] .bd-app-cal,.buddy[data-app="tools"] .bd-app-tools,.buddy[data-app="self"] .bd-app-self{opacity:1;transform:none}
+.bd-mini{transform-box:fill-box;transform-origin:50% 100%;animation:bob 1.4s ease-in-out infinite}
 .bd-flash{opacity:0;pointer-events:none}
 .buddy.boot .bd-flash{animation:boot .55s ease-out}
 @keyframes boot{0%{opacity:.85}100%{opacity:0}}
@@ -306,7 +378,8 @@ a{color:inherit}
 .dock .ind{position:absolute;z-index:0;top:6px;bottom:6px;left:6px;width:0;border-radius:999px;background:var(--violet);transition:left .35s cubic-bezier(.2,.75,.2,1), width .35s cubic-bezier(.2,.75,.2,1)}
 
 @media (max-width:880px){
-  .hero-grid,.pc,.lk-grid,.pair{grid-template-columns:minmax(0,1fr)}
+  .hero-grid,.pc,.lk-grid,.pair,.self{grid-template-columns:minmax(0,1fr)}
+  .self{gap:48px}
   .pc{gap:48px}
   .pair{gap:72px}
   .tools{grid-template-columns:repeat(2,minmax(0,1fr))}
@@ -363,7 +436,7 @@ a{color:inherit}
   <div class="hero-grid">
     <div>
       <h1>Andrei Barbosa</h1>
-      <p class="lede">Desenvolvedor. Transformo o problema de alguém em um app que funciona.</p>
+      <p class="lede">Desenvolvedor. Transformo o seu problema em um app ou site.</p>
       <div class="actions">
         <button class="punch" id="punch" type="button"><span class="dot" aria-hidden="true"></span><span id="punch-label">Bater ponto e ver os projetos</span></button>
         <div class="socials">
@@ -377,7 +450,7 @@ a{color:inherit}
     <div class="about">
       <img class="me" src="img/andrei.jpg" alt="Foto de Andrei Barbosa" width="56" height="56">
       <div>
-        <p><strong>Sou do Rio Grande do Sul e estudo Análise e Desenvolvimento de Sistemas na UPF.</strong> Comecei pela curiosidade e fiquei pelo prazer de ver alguém usando algo que eu fiz.</p>
+        <p>Comecei pela curiosidade e fiquei pelo prazer de ver alguém usando algo que eu fiz.</p>
         <p>Meus projetos nascem de gente próxima: o ponto de um amigo motorista, o trabalho da faculdade da minha namorada. Gosto de cuidar de tudo, do app à API, ao banco e ao deploy.</p>
       </div>
     </div>
@@ -392,6 +465,183 @@ a{color:inherit}
       <p>Todos começaram com alguém que tinha um problema de verdade.</p>
     </div>
 
+    <div class="wrap cards">
+      <article class="card" style="--acc:#1E8E4E;--acc-ink:#FFFFFF">
+        <div class="cover" aria-hidden="true">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="cv-pc-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3F49C9"/><stop offset="1" stop-color="#1E9A57"/></linearGradient><clipPath id="cv-pc-c"><rect x="26" y="26" width="40" height="40" rx="10"/></clipPath></defs>
+            <rect width="320" height="200" fill="url(#cv-pc-g)"/>
+            <circle cx="262" cy="40" r="70" fill="#FFFFFF" opacity=".07"/>
+            <image href="img/pontoclick-icon.png" x="26" y="26" width="40" height="40" clip-path="url(#cv-pc-c)"/>
+            <g class="cv-float">
+              <rect x="114" y="24" width="92" height="190" rx="18" fill="#08080C" stroke="#26252F" stroke-width="5"/>
+              <rect x="126" y="40" width="30" height="8" rx="4" fill="#1C1C24"/><circle cx="131" cy="44" r="2" fill="#22A35A"/>
+              <text x="128" y="78" font-size="24" font-weight="700" fill="#FFFFFF">10:14</text>
+              <rect x="126" y="88" width="68" height="18" rx="6" fill="#1C1C24"/>
+              <rect x="126" y="114" width="68" height="20" rx="8" fill="#22A35A"/>
+              <text x="160" y="127.5" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Bater ponto</text>
+              <rect x="126" y="142" width="68" height="34" rx="6" fill="#1C1C24"/>
+              <rect x="132" y="162" width="56" height="4" rx="2" fill="#2A2A34"/><rect x="132" y="162" width="30" height="4" rx="2" fill="#6A62F0"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="card-tag">App em produção</p>
+          <h3>PontoClick</h3>
+          <p class="card-desc">App de ponto gratuito, pensado para o funcionário, que funciona até sem internet.</p>
+          <button class="card-btn" type="button" data-open="pc">Ver projeto</button>
+        </div>
+      </article>
+
+      <article class="card" style="--acc:#F3C969;--acc-ink:#1A1406">
+        <div class="cover cover-lk" aria-hidden="true"><img src="img/02_partida.jpg" alt="" width="1456" height="819" loading="lazy"></div>
+        <div class="card-body">
+          <p class="card-tag">Jogo em Unity</p>
+          <h3>Lightkeeper</h3>
+          <p class="card-desc">Tower Defense 2D em que torres de luz defendem um farol das criaturas da sombra.</p>
+          <button class="card-btn" type="button" data-open="lk">Ver projeto</button>
+        </div>
+      </article>
+
+      <article class="card" style="--acc:#E5C27A;--acc-ink:#131C33">
+        <div class="cover" aria-hidden="true">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
+            <defs><radialGradient id="cv-cal-g" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#2B3A63"/><stop offset="1" stop-color="#131C33"/></radialGradient></defs>
+            <rect width="320" height="200" fill="url(#cv-cal-g)"/>
+            <text x="160" y="92" font-size="46" font-weight="600" fill="#E5C27A" text-anchor="middle">0,00</text>
+            <text x="160" y="112" font-size="11" fill="#9AA6C2" text-anchor="middle">g de desvio</text>
+            <g class="cv-beam"><rect x="88" y="134" width="144" height="5" rx="2.5" fill="#E5C27A"/><circle cx="92" cy="146" r="7" fill="#E5C27A" opacity=".6"/><circle cx="228" cy="146" r="7" fill="#E5C27A" opacity=".6"/></g>
+            <polygon points="160,138 151,160 169,160" fill="#E5C27A"/>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="card-tag">Site no ar</p>
+          <h3>Calibrar</h3>
+          <p class="card-desc">Confere a prescrição antes de ela ir para a farmácia de manipulação e bloqueia o envio se algo estiver errado.</p>
+          <button class="card-btn" type="button" data-open="cal">Ver projeto</button>
+        </div>
+      </article>
+
+      <article class="card" style="--acc:#3CC8A8;--acc-ink:#0B2A22">
+        <div class="cover" aria-hidden="true">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="cv-st-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#173A35"/><stop offset="1" stop-color="#2E7A66"/></linearGradient></defs>
+            <rect width="320" height="200" fill="url(#cv-st-g)"/>
+            <g class="cv-float">
+              <rect x="108" y="30" width="104" height="160" rx="12" fill="#F3F2F9"/>
+              <rect x="138" y="22" width="44" height="16" rx="6" fill="#5C5A7E"/>
+              <g class="cv-check"><circle cx="128" cy="64" r="7" fill="#1E9A57"/><path d="M124.5 64 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="61" width="54" height="6" rx="3" fill="#C9C7DD"/></g>
+              <g class="cv-check"><circle cx="128" cy="90" r="7" fill="#1E9A57"/><path d="M124.5 90 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="87" width="44" height="6" rx="3" fill="#C9C7DD"/></g>
+              <g class="cv-check"><circle cx="128" cy="116" r="7" fill="#1E9A57"/><path d="M124.5 116 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="113" width="50" height="6" rx="3" fill="#C9C7DD"/></g>
+              <circle cx="128" cy="142" r="6.5" fill="none" stroke="#9A98B8" stroke-width="2"/><rect x="142" y="139" width="38" height="6" rx="3" fill="#C9C7DD"/>
+              <rect x="122" y="160" width="76" height="16" rx="8" fill="#AE5A33"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="card-tag">UX em equipe</p>
+          <h3>Desafio Stara</h3>
+          <p class="card-desc">Uma experiência digital para a inspeção de qualidade no chão de fábrica, no lugar de papel e planilha.</p>
+          <button class="card-btn" type="button" data-open="st">Ver projeto</button>
+        </div>
+      </article>
+
+      <article class="card" style="--acc:#5351F3;--acc-ink:#FFFFFF">
+        <div class="cover" aria-hidden="true">
+          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
+            <defs><linearGradient id="cv-self-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4846E3"/><stop offset="1" stop-color="#1B9AA3"/></linearGradient></defs>
+            <rect width="320" height="200" fill="url(#cv-self-g)"/>
+            <rect x="46" y="30" width="200" height="136" rx="12" fill="#17163A"/>
+            <rect x="46" y="30" width="200" height="18" rx="12" fill="#2A2960"/><rect x="46" y="40" width="200" height="8" fill="#2A2960"/>
+            <circle cx="58" cy="39" r="3" fill="#F2AC86"/><circle cx="68" cy="39" r="3" fill="#E5C27A"/><circle cx="78" cy="39" r="3" fill="#3CC8A8"/>
+            <rect x="62" y="62" width="96" height="14" rx="4" fill="#FFFFFF"/>
+            <rect x="62" y="84" width="124" height="6" rx="3" fill="#8E8CC0"/>
+            <rect x="62" y="96" width="100" height="6" rx="3" fill="#8E8CC0"/>
+            <rect x="62" y="114" width="56" height="16" rx="8" fill="#F08A3C"/>
+            <g class="cv-float">
+              <rect x="206" y="104" width="76" height="52" rx="8" fill="#3A3878"/>
+              <rect x="212" y="110" width="64" height="40" rx="5" fill="#0F0E26"/>
+              <ellipse cx="233" cy="128" rx="5" ry="6" fill="#FFFFFF"/><ellipse cx="255" cy="128" rx="5" ry="6" fill="#FFFFFF"/>
+              <path d="M238 139 Q244 144 250 139" stroke="#F2AC86" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+              <path d="M198 156 H290 L285 168 H203 Z" fill="#4E4C98"/>
+            </g>
+          </svg>
+        </div>
+        <div class="card-body">
+          <p class="card-tag">Site pessoal</p>
+          <h3>Este portfólio</h3>
+          <p class="card-desc">A página que você está vendo, com demonstrações que dá para tocar e um notebook que acompanha a visita.</p>
+          <button class="card-btn" type="button" data-open="self">Ver projeto</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section id="stack" class="band-tools">
+    <div class="wrap sec-intro">
+      <h2>Ferramentas</h2>
+      <p>O que eu usei nos projetos acima.</p>
+    </div>
+    <div class="wrap tools" id="tools">
+      <div class="t-group"><h3>Mobile</h3><ul>
+        <li class="tool" style="--c:#54C5F8;--d:0"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-flutter"/></svg><span>Flutter</span></li>
+        <li class="tool" style="--c:#2CB7F6;--d:1"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-dart"/></svg><span>Dart</span></li>
+      </ul></div>
+      <div class="t-group"><h3>Back-end</h3><ul>
+        <li class="tool" style="--c:#5FA04E;--d:2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-nodedotjs"/></svg><span>Node.js</span></li>
+        <li class="tool" style="--c:var(--ink);--d:3"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-express"/></svg><span>Express</span></li>
+        <li class="tool" style="--c:#5C9BD1;--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-mysql"/></svg><span>MySQL</span></li>
+      </ul></div>
+      <div class="t-group"><h3>Web</h3><ul>
+        <li class="tool" style="--c:var(--js);--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-javascript"/></svg><span>JavaScript</span></li>
+        <li class="tool" style="--c:#4A8FE0;--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-typescript"/></svg><span>TypeScript</span></li>
+        <li class="tool" style="--c:#E34F26;--d:7"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-html5"/></svg><span>HTML</span></li>
+        <li class="tool" style="--c:#3D8BF2;--d:8"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-css3"/></svg><span>CSS</span></li>
+      </ul></div>
+      <div class="t-group"><h3>Jogos</h3><ul>
+        <li class="tool" style="--c:var(--ink);--d:9"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-unity"/></svg><span>Unity</span></li>
+        <li class="tool" style="--c:#A86AD8;--d:10"><svg viewBox="0 0 128 128" aria-hidden="true"><use href="#t-csharp"/></svg><span>C#</span></li>
+      </ul></div>
+      <div class="t-group"><h3>No dia a dia</h3><ul>
+        <li class="tool" style="--c:#F05032;--d:11"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-git"/></svg><span>Git</span></li>
+        <li class="tool" style="--c:var(--ink);--d:12"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-github"/></svg><span>GitHub</span></li>
+        <li class="tool" style="--c:var(--ink);--d:13"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-vercel"/></svg><span>Vercel</span></li>
+        <li class="tool" style="--c:var(--ink);--d:14"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-render"/></svg><span>Render</span></li>
+      </ul></div>
+    </div>
+  </section>
+
+  <section class="end-band" id="contato">
+   <div class="wrap end">
+    <h2>Vamos trabalhar juntos?</h2>
+    <div class="paths">
+      <div class="path">
+        <h3>Tem um projeto ou um problema que gostaria de resolver?</h3>
+        <p>Faço apps e sites como freelancer. Cuido de tudo, da primeira conversa até o projeto no ar.</p>
+      </div>
+      <div class="path">
+        <h3>Tem uma vaga?</h3>
+        <p>Procuro vagas como desenvolvedor web ou mobile.</p>
+      </div>
+    </div>
+    <p class="closing">Entre em contato comigo via WhatsApp ou LinkedIn.</p>
+    <div class="actions">
+      <div class="socials">
+        <a class="icon wa" href="https://wa.me/5554996389461" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+        <a class="icon in" href="https://www.linkedin.com/in/andrei-barbosa-7ba99a22a" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg></a>
+        <a class="icon gh" href="https://github.com/Andrei-spect" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a>
+      </div>
+    </div>
+   </div>
+  </section>
+</main>
+
+<div class="sheet" id="sheet" hidden>
+  <div class="sheet-back" data-close></div>
+  <div class="sheet-panel" role="dialog" aria-modal="true" tabindex="-1">
+    <div class="sheet-top"><button class="sheet-x" type="button" data-close aria-label="Fechar">×</button></div>
+
+    <div class="detail" data-p="pc" hidden>
     <div class="band-pc">
     <article class="wrap pc" aria-labelledby="pc-title">
       <div>
@@ -400,7 +650,7 @@ a{color:inherit}
           <h3 id="pc-title">PontoClick</h3>
         </div>
         <p class="p-kind">Projeto pessoal, feito sozinho e em produção</p>
-        <p class="story">Um ex-colega é motorista e saía para a estrada antes de a empresa abrir, então anotava o ponto à mão. Os apps que ele achava eram todos pagos. Fiz um <em>app de ponto gratuito, pensado para o funcionário</em>, que calcula horas trabalhadas, horas extras e gera o relatório do mês em PDF.</p>
+        <p class="story">PontoClick foi desenvolvido para resolver um problema de um amigo que é motorista e saía para a estrada antes da empresa abrir, então anotava o ponto à mão. Os aplicativos que ele encontrava eram todos pagos. Fiz um <em>app de ponto gratuito, pensado para o funcionário</em>, que calcula horas trabalhadas, horas extras e gera o relatório do mês em PDF.</p>
         <dl class="facts">
           <dt>Sem internet</dt><dd>Os pontos ficam numa fila no celular e sincronizam quando a conexão volta, sem duplicar.</dd>
           <dt>Turno da noite</dt><dd>Quem entra num dia e sai no outro tem o ponto contado no dia certo, com a mesma regra no app e na API.</dd>
@@ -444,7 +694,9 @@ a{color:inherit}
       </div>
     </article>
     </div>
+    </div>
 
+    <div class="detail" data-p="lk" hidden>
     <div class="lk" id="lightkeeper">
       <article class="wrap" aria-labelledby="lk-title">
         <div class="lk-stage" id="lk-stage">
@@ -469,9 +721,10 @@ a{color:inherit}
         </div>
       </article>
     </div>
+    </div>
 
-    <div class="band-pair">
-    <div class="wrap pair">
+    <div class="detail" data-p="cal" hidden>
+    <div class="band-pair"><div class="wrap pair solo">
       <article aria-labelledby="cal-title">
         <h3 id="cal-title">Calibrar</h3>
         <p class="p-kind">Site no ar, criado a partir de um trabalho da faculdade da minha namorada</p>
@@ -494,7 +747,11 @@ a{color:inherit}
           <a class="link" href="https://github.com/Andrei-spect/Calibrarproject" target="_blank" rel="noopener">Código</a>
         </div>
       </article>
+    </div></div>
+    </div>
 
+    <div class="detail" data-p="st" hidden>
+    <div class="band-pair"><div class="wrap pair solo">
       <article aria-labelledby="st-title">
         <h3 id="st-title">Desafio Stara</h3>
         <p class="p-kind">Projeto de UX em equipe, proposto pela Stara aos alunos da UPF</p>
@@ -507,70 +764,37 @@ a{color:inherit}
         </ul>
         <p class="built"><strong>Áreas</strong> UX, UI e design de produto.</p>
       </article>
+    </div></div>
     </div>
 
-    <p class="wrap others">Também no GitHub: <a class="link" href="https://github.com/Andrei-spect/ADS-ANDREIBARBOSA-ROTALIVRE" target="_blank" rel="noopener">Rota Livre</a>, um site de locação de veículos.</p>
+    <div class="detail" data-p="self" hidden>
+    <div class="band-self">
+    <div class="wrap self">
+      <article aria-labelledby="self-title">
+        <h3 id="self-title">Este portfólio</h3>
+        <p class="p-kind">Projeto pessoal, a página que você está vendo agora</p>
+        <p class="story">Eu queria mostrar os projetos funcionando, não só falar deles. Então cada um ganhou uma demonstração que dá para tocar, e um notebook que acompanha a visita.</p>
+        <ul class="stara">
+          <li><b>Demonstrações</b><span>O celular do PontoClick, o mapa do Lightkeeper e a balança do Calibrar, com dados de exemplo.</span></li>
+          <li><b>Mascote</b><span>O notebook anda junto com a página e abre cada projeto na tela dele.</span></li>
+          <li><b>Tema claro e escuro</b><span>Segue o celular ou o computador de quem visita e diminui as animações para quem prefere menos movimento.</span></li>
+        </ul>
+        <p class="built"><strong>Feito com</strong> HTML, CSS e JavaScript, sem bibliotecas, publicado no GitHub Pages.</p>
+        <div class="links"><a class="link" href="https://github.com/Andrei-spect/Andrei-spect.github.io" target="_blank" rel="noopener">Código no GitHub</a></div>
+      </article>
+      <figure class="map">
+        <div class="map-frame">
+          <div class="map-bar" aria-hidden="true"><i></i><i></i><i></i><span>andrei-spect.github.io</span></div>
+          <nav class="map-page" id="map-page" aria-label="Mapa desta página"></nav>
+        </div>
+        <figcaption>O quadro branco mostra onde você está. Toque numa parte para ir até ela.</figcaption>
+      </figure>
     </div>
-  </section>
+    </div>
+    </div>
+  </div>
+</div>
 
-  <section id="stack" class="band-tools">
-    <div class="wrap sec-intro">
-      <h2>Ferramentas</h2>
-      <p>O que eu usei de verdade nos projetos acima.</p>
-    </div>
-    <div class="wrap tools" id="tools">
-      <div class="t-group"><h3>Mobile</h3><ul>
-        <li class="tool" style="--c:#54C5F8;--d:0"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-flutter"/></svg><span>Flutter</span></li>
-        <li class="tool" style="--c:#2CB7F6;--d:1"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-dart"/></svg><span>Dart</span></li>
-      </ul></div>
-      <div class="t-group"><h3>Back-end</h3><ul>
-        <li class="tool" style="--c:#5FA04E;--d:2"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-nodedotjs"/></svg><span>Node.js</span></li>
-        <li class="tool" style="--c:var(--ink);--d:3"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-express"/></svg><span>Express</span></li>
-        <li class="tool" style="--c:#5C9BD1;--d:4"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-mysql"/></svg><span>MySQL</span></li>
-      </ul></div>
-      <div class="t-group"><h3>Web</h3><ul>
-        <li class="tool" style="--c:var(--js);--d:5"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-javascript"/></svg><span>JavaScript</span></li>
-        <li class="tool" style="--c:#4A8FE0;--d:6"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-typescript"/></svg><span>TypeScript</span></li>
-        <li class="tool" style="--c:#E34F26;--d:7"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-html5"/></svg><span>HTML</span></li>
-        <li class="tool" style="--c:#3D8BF2;--d:8"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-css3"/></svg><span>CSS</span></li>
-      </ul></div>
-      <div class="t-group"><h3>Jogos</h3><ul>
-        <li class="tool" style="--c:var(--ink);--d:9"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-unity"/></svg><span>Unity</span></li>
-        <li class="tool" style="--c:#A86AD8;--d:10"><svg viewBox="0 0 128 128" aria-hidden="true"><use href="#t-csharp"/></svg><span>C#</span></li>
-      </ul></div>
-      <div class="t-group"><h3>No dia a dia</h3><ul>
-        <li class="tool" style="--c:#F05032;--d:11"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-git"/></svg><span>Git</span></li>
-        <li class="tool" style="--c:var(--ink);--d:12"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-github"/></svg><span>GitHub</span></li>
-        <li class="tool" style="--c:var(--ink);--d:13"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-vercel"/></svg><span>Vercel</span></li>
-        <li class="tool" style="--c:var(--ink);--d:14"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#t-render"/></svg><span>Render</span></li>
-      </ul></div>
-    </div>
-  </section>
-
-  <section class="end-band" id="contato">
-   <div class="wrap end">
-    <h2>Vamos trabalhar juntos?</h2>
-    <div class="paths">
-      <div class="path">
-        <h3>Tem um projeto ou um problema que gostaria de resolver?</h3>
-        <p>Faço apps, sites e APIs como freelancer. Cuido de tudo, da primeira conversa até o projeto no ar.</p>
-      </div>
-      <div class="path">
-        <h3>Tem uma vaga?</h3>
-        <p>Procuro estágio ou vaga júnior em desenvolvimento, presencial, híbrida ou remota.</p>
-      </div>
-    </div>
-    <p class="closing">Me chama no WhatsApp ou no LinkedIn.</p>
-    <div class="actions">
-      <div class="socials">
-        <a class="icon wa" href="https://wa.me/5554996389461" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
-        <a class="icon in" href="https://www.linkedin.com/in/andrei-barbosa-7ba99a22a" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg></a>
-        <a class="icon gh" href="https://github.com/Andrei-spect" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a>
-      </div>
-    </div>
-   </div>
-  </section>
-</main>
 
 <div class="buddy" id="buddy">
   <p class="bubble" id="bubble" role="status" aria-live="polite"></p>
@@ -645,6 +869,22 @@ a{color:inherit}
             <g class="bd-tool"><use href="#t-csharp" x="48" y="16" width="24" height="24" fill="#A86AD8"/><text x="60" y="52" font-size="5.5" fill="#FFFFFF" text-anchor="middle">C#</text></g>
             <g class="bd-tool"><use href="#t-git" x="48" y="16" width="24" height="24" fill="#F05032"/><text x="60" y="52" font-size="5.5" fill="#FFFFFF" text-anchor="middle">Git</text></g>
             <g class="bd-tool"><use href="#t-github" x="48" y="16" width="24" height="24" fill="#FFFFFF"/><text x="60" y="52" font-size="5.5" fill="#FFFFFF" text-anchor="middle">GitHub</text></g>
+          </g>
+          <!-- Este portfólio: a própria página, com um notebook mini dentro -->
+          <g class="bd-app bd-app-self">
+            <rect x="22" y="10" width="76" height="50" fill="#17163A"/>
+            <rect x="22" y="10" width="76" height="6" fill="#2A2960"/>
+            <circle cx="26" cy="13" r="1" fill="#F2AC86"/><circle cx="29.5" cy="13" r="1" fill="#E5C27A"/><circle cx="33" cy="13" r="1" fill="#3CC8A8"/>
+            <rect x="27" y="21" width="34" height="5" rx="1.5" fill="#FFFFFF"/>
+            <rect x="27" y="29" width="42" height="2.4" rx="1.2" fill="#8E8CC0"/>
+            <rect x="27" y="33.5" width="34" height="2.4" rx="1.2" fill="#8E8CC0"/>
+            <rect x="27" y="41" width="20" height="6" rx="3" fill="#F08A3C"/>
+            <g class="bd-mini">
+              <rect x="77" y="38" width="16" height="11" rx="2" fill="#3A3878"/>
+              <rect x="78.5" y="39.5" width="13" height="8" rx="1" fill="#0F0E26"/>
+              <circle cx="82.5" cy="43.3" r="1.2" fill="#FFFFFF"/><circle cx="87.5" cy="43.3" r="1.2" fill="#FFFFFF"/>
+              <path d="M75 49 H95 L94 52 H76 Z" fill="#4E4C98"/>
+            </g>
           </g>
           <rect class="bd-flash" x="22" y="10" width="76" height="50" fill="#FFFFFF"/>
         </g>
@@ -958,18 +1198,19 @@ a{color:inherit}
     /* falas quando chega em cada parte da página (uma vez cada) */
     var lines = {
       'inicio': ['Oi! Eu sou o notebook do Andrei. Bate o ponto ali e bora ver os projetos.', null],
+      'projetos': ['Escolhe um projeto e clica. Eu abro ele na minha tela também!', 'happy'],
       'pc': ['Esse ele fez sozinho, do app ao servidor. Testa o celular aqui do lado!', 'happy'],
-      'lightkeeper': ['Psiu... passa o mouse no mapa. Eu tenho medo do escuro.', 'wow'],
-      'pair': ['Aperta o botão da balança. É satisfatório, confia.', null],
+      'lk': ['Psiu... passa o mouse no mapa. Eu tenho medo do escuro.', 'wow'],
+      'cal': ['Aperta o botão da balança. É satisfatório, confia.', null],
+      'st': ['Esse foi em equipe, pensando em quem trabalha de luva no chão de fábrica.', null],
+      'self': ['Esse aqui é a minha casa! Olha a gente ali no mapa.', 'wow'],
       'stack': ['Olha tudo acendendo! Ele usou cada uma dessas.', 'happy'],
       'contato': ['Chama ele! Eu entrego o recado.', 'happy']
     };
     var seen = {};
     var targets = [
       ['inicio', document.getElementById('inicio')],
-      ['pc', document.querySelector('.band-pc')],
-      ['lightkeeper', document.getElementById('lightkeeper')],
-      ['pair', document.querySelector('.band-pair')],
+      ['projetos', document.getElementById('projetos')],
       ['stack', document.getElementById('stack')],
       ['contato', document.getElementById('contato')]
     ];
@@ -987,7 +1228,7 @@ a{color:inherit}
     }
 
     /* abre o projeto da seção na tela do notebook */
-    var appOf = {pc: 'pc', lightkeeper: 'lk', pair: 'cal', stack: 'tools'};
+    var appOf = {pc: 'pc', lk: 'lk', cal: 'cal', self: 'self', stack: 'tools'};
     var tools = Array.prototype.slice.call(buddy.querySelectorAll('.bd-tool'));
     var toolI = 0, toolTimer = null, currentApp = null;
     function showTool(){
@@ -1015,6 +1256,17 @@ a{color:inherit}
       }, {rootMargin: '-45% 0px -50% 0px'});
       targets.forEach(function(t){ if (t[1]) appIO.observe(t[1]); });
     }
+
+    /* quando um projeto abre no painel, o notebook abre ele também e comenta (uma vez cada) */
+    document.addEventListener('project:open', function(e){
+      var key = e.detail;
+      openApp(appOf[key] || null);
+      if (!seen['p-' + key] && lines[key]){
+        seen['p-' + key] = true;
+        setTimeout(function(){ say(lines[key][0], lines[key][1]); }, 450);
+      }
+    });
+    document.addEventListener('project:close', function(){ openApp(null); });
 
     /* conversa quando clicam nele */
     var pokes = ['Ei, isso faz cócegas!', 'Compilando uma piada... erro de sintaxe.', 'Já bebeu água hoje?', 'Funciona na minha máquina. Eu sou a máquina.', 'Estou com 100% de bateria e 0% de bugs. Acho.', 'Se gostou, chama o Andrei no WhatsApp!'];
@@ -1049,6 +1301,104 @@ a{color:inherit}
       say('Voltei! Senti sua falta.', 'happy', 3000);
       btn.focus();
     });
+  })();
+
+  /* painel que abre os detalhes de cada projeto */
+  (function(){
+    var sheet = document.getElementById('sheet');
+    if (!sheet) return;
+    var panel = sheet.querySelector('.sheet-panel');
+    var details = Array.prototype.slice.call(sheet.querySelectorAll('.detail'));
+    var outside = [document.getElementById('inicio'), document.querySelector('main'), document.getElementById('dock')];
+    var opener = null;
+    function open(key, btn){
+      var d = sheet.querySelector('.detail[data-p="' + key + '"]');
+      if (!d) return;
+      opener = btn || null;
+      details.forEach(function(x){ x.hidden = x !== d; });
+      var h = d.querySelector('h3[id]');
+      if (h) panel.setAttribute('aria-labelledby', h.id);
+      sheet.hidden = false;
+      document.documentElement.classList.add('sheet-open');
+      outside.forEach(function(el){ if (el) el.inert = true; });
+      panel.scrollTop = 0;
+      panel.focus({preventScroll: true});
+      document.dispatchEvent(new CustomEvent('project:open', {detail: key}));
+    }
+    function close(noFocus){
+      if (sheet.hidden) return;
+      sheet.hidden = true;
+      document.documentElement.classList.remove('sheet-open');
+      outside.forEach(function(el){ if (el) el.inert = false; });
+      if (opener && noFocus !== true) opener.focus({preventScroll: true});
+      document.dispatchEvent(new CustomEvent('project:close'));
+    }
+    document.addEventListener('click', function(e){
+      var b = e.target.closest('[data-open]');
+      if (b){ open(b.getAttribute('data-open'), b); return; }
+      if (e.target.closest('[data-close]')) close();
+    });
+    document.addEventListener('keydown', function(e){ if (e.key === 'Escape' && !sheet.hidden) close(); });
+    window.projectSheet = {open: open, close: close};
+  })();
+
+  /* mapa da própria página: cada parte vira um bloco, e o quadro branco segue a rolagem */
+  (function(){
+    var map = document.getElementById('map-page');
+    if (!map) return;
+    var parts = [
+      ['Início', '#inicio', 'linear-gradient(135deg,#5351F3,#8A5BD6)'],
+      ['Projetos', '#projetos', 'linear-gradient(135deg,#1E9A57,#3F49C9 40%,#8A6A35 75%,#1B9AA3)'],
+      ['Ferramentas', '#stack', 'linear-gradient(135deg,#2A2960,#1B6F78)'],
+      ['Contato', '#contato', 'linear-gradient(120deg,#0D7884,#2A2FB0)']
+    ].map(function(p){
+      var el = document.querySelector(p[1]);
+      if (!el) return null;
+      var a = document.createElement('a');
+      a.href = '#'; a.textContent = p[0]; a.style.setProperty('--b', p[2]);
+      a.addEventListener('click', function(e){
+        e.preventDefault();
+        // o mapa fica dentro do painel do projeto: fecha o painel e leva até a parte escolhida
+        if (window.projectSheet) window.projectSheet.close(true);
+        window.scrollTo({top: el.getBoundingClientRect().top + window.scrollY, behavior: reduce ? 'auto' : 'smooth'});
+      });
+      map.appendChild(a);
+      return {a: a, el: el};
+    }).filter(Boolean);
+    var view = document.createElement('div');
+    view.className = 'map-view';
+    view.setAttribute('aria-hidden', 'true');
+    view.innerHTML = '<span>Você está aqui</span>';
+    map.appendChild(view);
+
+    var scale = 1;
+    function layout(){
+      var docH = document.documentElement.scrollHeight;
+      scale = map.clientHeight / docH;
+      parts.forEach(function(p){
+        var top = (p.el.getBoundingClientRect().top + window.scrollY) * scale;
+        var h = Math.max(4, p.el.offsetHeight * scale - 3);
+        p.a.style.top = top + 'px';
+        p.a.style.height = h + 'px';
+        p.a.classList.toggle('tiny', h < 15);
+      });
+      place();
+    }
+    function place(){
+      view.style.top = (window.scrollY * scale) + 'px';
+      view.style.height = Math.max(18, window.innerHeight * scale) + 'px';
+    }
+    var queued = false;
+    window.addEventListener('scroll', function(){
+      if (queued) return;
+      queued = true;
+      requestAnimationFrame(function(){ queued = false; place(); });
+    }, {passive: true});
+    window.addEventListener('resize', layout);
+    window.addEventListener('load', layout);
+    document.addEventListener('project:open', function(e){ if (e.detail === 'self') layout(); });
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(layout);
+    layout();
   })();
 
   /* dock inferior */
