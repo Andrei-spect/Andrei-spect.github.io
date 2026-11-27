@@ -7,7 +7,7 @@
 <meta property="og:title" content="Andrei Barbosa · Portfólio">
 <meta property="og:description" content="Desenvolvedor. Transformo o problema de alguém em um app que funciona.">
 <meta property="og:type" content="website">
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%2224%22%20height%3D%2217%22%20rx%3D%223%22%20fill%3D%22%233A3878%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%225%22%20width%3D%2220%22%20height%3D%2213%22%20rx%3D%222%22%20fill%3D%22%230F0E26%22%2F%3E%3Ccircle%20cx%3D%2212.5%22%20cy%3D%2211%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2219.5%22%20cy%3D%2211%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2%2021h28l-2%205H4z%22%20fill%3D%22%234E4C98%22%2F%3E%3C%2Fsvg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20x%3D%224%22%20y%3D%223%22%20width%3D%2224%22%20height%3D%2217%22%20rx%3D%223%22%20fill%3D%22%233F3F46%22%2F%3E%3Crect%20x%3D%226%22%20y%3D%225%22%20width%3D%2220%22%20height%3D%2213%22%20rx%3D%222%22%20fill%3D%22%2318181B%22%2F%3E%3Ccircle%20cx%3D%2212.5%22%20cy%3D%2211%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2219.5%22%20cy%3D%2211%22%20r%3D%222%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2%2021h28l-2%205H4z%22%20fill%3D%22%2352525B%22%2F%3E%3C%2Fsvg%3E">
 <style>:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
 <title>Andrei Barbosa · Portfólio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,9 +18,9 @@
 @property --x { syntax: "<percentage>"; inherits: true; initial-value: 69%; }
 @property --y { syntax: "<percentage>"; inherits: true; initial-value: 20%; }
 :root{
-  --bg:#15142C; --raise:#1E1D3C; --line:#2F2E55; --ink:#F2F1FB; --soft:#A9A7CC;
-  --violet:#8583FF; --on-violet:#15142C; --peach:#F2AC86; --go:#3CC37A; --js:#F7DF1E;
-  --teal:#2FC2C9; --aur-op:.55; --grain-op:.07; --glow:22%;
+  --bg:#09090B; --raise:#18181B; --line:#27272A; --ink:#FAFAFA; --soft:#A1A1AA;
+  --violet:#FAFAFA; --on-violet:#18181B; --peach:#D4D4D8; --go:#22C55E; --js:#F7DF1E;
+  --teal:#71717A; --aur-op:.14; --grain-op:.05; --glow:7%;
   --display:"Funnel Display","Segoe UI",system-ui,sans-serif;
   --text:"Funnel Sans","Segoe UI",system-ui,sans-serif;
   /* blocos com identidade própria, iguais nos dois temas */
@@ -30,14 +30,14 @@
   color-scheme:dark;
 }
 @media (prefers-color-scheme: light){:root:not([data-theme="dark"]){
-  --bg:#F3F2F9; --raise:#FFFFFF; --line:#DCDAEA; --ink:#17163A; --soft:#5C5A7E;
-  --violet:#4846E3; --on-violet:#FFFFFF; --peach:#AE5A33; --go:#1E9A57; --js:#B39600;
-  --teal:#1B9AA3; --aur-op:.32; --grain-op:.045; --glow:14%; color-scheme:light;
+  --bg:#FFFFFF; --raise:#FFFFFF; --line:#E4E4E7; --ink:#09090B; --soft:#71717A;
+  --violet:#18181B; --on-violet:#FAFAFA; --peach:#52525B; --go:#16A34A; --js:#B39600;
+  --teal:#A1A1AA; --aur-op:.12; --grain-op:.03; --glow:5%; color-scheme:light;
 }}
 :root[data-theme="light"]{
-  --bg:#F3F2F9; --raise:#FFFFFF; --line:#DCDAEA; --ink:#17163A; --soft:#5C5A7E;
-  --violet:#4846E3; --on-violet:#FFFFFF; --peach:#AE5A33; --go:#1E9A57; --js:#B39600;
-  --teal:#1B9AA3; --aur-op:.32; --grain-op:.045; --glow:14%; color-scheme:light;
+  --bg:#FFFFFF; --raise:#FFFFFF; --line:#E4E4E7; --ink:#09090B; --soft:#71717A;
+  --violet:#18181B; --on-violet:#FAFAFA; --peach:#52525B; --go:#16A34A; --js:#B39600;
+  --teal:#A1A1AA; --aur-op:.12; --grain-op:.03; --glow:5%; color-scheme:light;
 }
 
 *{box-sizing:border-box}
@@ -71,40 +71,95 @@ a{color:inherit}
 .link{color:var(--violet);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 .link:hover{text-decoration-thickness:2px}
 
-/* ---------- topo: relógio de ponto ---------- */
-.hero{padding-block:48px 88px}
-.today{color:var(--soft);font-size:1rem;animation:fade .6s ease both}
-.clock{font-family:var(--display);font-weight:300;font-size:clamp(4.2rem,16.5vw,13.5rem);line-height:.92;letter-spacing:-.02em;display:flex;align-items:baseline;margin-top:6px;user-select:none}
-.slot{display:inline-block;width:.58em;height:.95em;overflow:hidden;text-align:center;position:relative}
-.slot span{display:block;animation:rise .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--i) * 70ms)}
-.slot span.tick{animation:roll .42s cubic-bezier(.2,.75,.2,1) both}
-.sep{display:inline-block;width:.26em;text-align:center;color:var(--peach);transform:translateY(-.06em)}
-.clock .sec{color:var(--soft)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px 64px;align-items:end;margin-top:40px}
-.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);font-weight:700;letter-spacing:-.025em;animation:fade .7s .5s ease both}
-.lede{margin-top:16px;font-size:clamp(1.1rem,2vw,1.3rem);max-width:34ch;color:var(--ink);animation:fade .7s .62s ease both}
-.actions{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px;animation:fade .7s .74s ease both}
-.punch{font:inherit;font-weight:650;font-size:1rem;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:14px;background:var(--violet);color:var(--on-violet);transition:background-color .3s ease, transform .15s ease}
-.punch:hover{transform:translateY(-1px)}
-.punch:active{transform:scale(.98)}
-.punch .dot{width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.85}
-.punch.done{background:var(--go);color:#fff}
-.punch.done .dot{animation:pop .4s ease}
-.socials{display:flex;gap:10px}
-.icon{width:48px;height:48px;border-radius:14px;display:inline-grid;place-items:center;color:var(--ink);background:var(--raise);border:1px solid var(--line);transition:color .2s ease, border-color .2s ease, transform .15s ease}
-.icon svg{width:22px;height:22px;fill:currentColor}
+/* ---------- topo: barra, selo com o relógio, título centralizado ---------- */
+.topbar{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:20px;padding-bottom:12px;animation:fade .6s ease both}
+.brand{display:inline-flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font-family:var(--display);font-weight:700;font-size:1.05rem;letter-spacing:-.01em}
+.brand-photo{width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;border:2px solid var(--line);transition:border-color .2s ease, transform .2s ease}
+.brand:hover .brand-photo{border-color:var(--ink);transform:scale(1.05)}
+.socials{display:flex;gap:8px}
+.icon{width:42px;height:42px;border-radius:12px;display:inline-grid;place-items:center;color:var(--ink);background:color-mix(in srgb, var(--raise) 70%, transparent);border:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:color .2s ease, border-color .2s ease, transform .15s ease}
+.icon svg{width:20px;height:20px;fill:currentColor}
 .icon:hover{transform:translateY(-2px)}
 .icon.gh:hover{border-color:var(--ink)}
 .icon.in:hover{color:#0A66C2;border-color:#0A66C2}
 .icon.wa:hover{color:#25D366;border-color:#25D366}
-.about{border-top:1px solid var(--line);padding-top:20px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;animation:fade .7s .86s ease both}
-.me{width:56px;height:56px;border-radius:50%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .4s ease;border:2px solid var(--line)}
-.about:hover .me{filter:none}
-.about p{color:var(--soft);max-width:42ch}
-.about p + p{margin-top:10px}
-.about strong{color:var(--ink);font-weight:600}
+
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:56px 48px}
+.badge{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 10px;padding:7px 16px 7px 12px;border-radius:999px;font-size:.88rem;font-weight:600;color:var(--ink);background:color-mix(in srgb, var(--raise) 72%, transparent);border:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);animation:fade .6s ease both}
+.pulse{position:relative;width:9px;height:9px;border-radius:50%;background:var(--go)}
+.pulse::after{content:"";position:absolute;inset:0;border-radius:50%;background:var(--go);animation:ping 1.8s cubic-bezier(0,0,.2,1) infinite}
+@keyframes ping{75%,100%{transform:scale(2.6);opacity:0}}
+.badge-sep{width:1px;height:14px;background:var(--line)}
+.today{color:var(--soft);font-weight:500}
+.clock{font-family:var(--display);font-weight:650;display:inline-flex;align-items:baseline;font-variant-numeric:tabular-nums;user-select:none}
+.slot{display:inline-block;width:.62em;height:1.2em;overflow:hidden;text-align:center;position:relative;line-height:1.2}
+.slot span{display:block;animation:rise .8s cubic-bezier(.2,.75,.2,1) both;animation-delay:calc(var(--i) * 70ms)}
+.slot span.tick{animation:roll .42s cubic-bezier(.2,.75,.2,1) both}
+.sep{display:inline-block;width:.3em;text-align:center;color:var(--peach)}
+.clock .sec{color:var(--soft)}
+.hero h1{margin-top:26px;font-size:clamp(3rem,10vw,7.4rem);font-weight:750;letter-spacing:-.04em;line-height:.95;background:linear-gradient(180deg, var(--ink) 30%, color-mix(in srgb, var(--ink) 55%, var(--violet)));-webkit-background-clip:text;background-clip:text;color:transparent;animation:fade .7s .15s ease both}
+.lede{margin:22px auto 0;font-size:clamp(1.1rem,2.2vw,1.4rem);max-width:32ch;color:var(--soft);animation:fade .7s .28s ease both}
+.actions{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:12px;margin-top:32px;animation:fade .7s .4s ease both}
+.punch{font:inherit;font-weight:650;font-size:1rem;border:0;cursor:pointer;display:inline-flex;align-items:center;gap:10px;padding:15px 24px;border-radius:999px;background:var(--violet);color:var(--on-violet);box-shadow:0 14px 30px -14px var(--violet);transition:background-color .3s ease, transform .15s ease}
+.punch:hover{transform:translateY(-2px)}
+.punch:active{transform:scale(.98)}
+.punch .dot{width:10px;height:10px;border-radius:50%;background:currentColor;opacity:.85}
+.punch.done{background:var(--go);color:#fff;box-shadow:0 14px 30px -14px var(--go)}
+.punch.done .dot{animation:pop .4s ease}
+.ghost{display:inline-flex;align-items:center;gap:9px;padding:14px 22px;border-radius:999px;font-weight:650;text-decoration:none;color:var(--ink);background:color-mix(in srgb, var(--raise) 70%, transparent);border:1px solid var(--line);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:border-color .2s ease, transform .15s ease}
+.ghost svg{width:18px;height:18px;fill:#25D366}
+.ghost:hover{transform:translateY(-2px);border-color:#25D366}
 .punch-log{min-height:1.6em;margin-top:14px;color:var(--go);font-weight:600}
 .punch-log:not(:empty){animation:slide .4s ease both}
+.proof{display:inline-flex;align-items:center;gap:14px;margin-top:10px;text-decoration:none;color:var(--soft);animation:fade .7s .52s ease both}
+.proof b{color:var(--ink);font-weight:650}
+.stack-av{display:flex}
+.av{width:40px;height:40px;border-radius:50%;overflow:hidden;border:2.5px solid var(--bg);margin-left:-10px;display:grid;place-items:center;background:#141331;transition:transform .25s cubic-bezier(.3,1.5,.5,1)}
+.av:first-child{margin-left:0}
+.av img,.av svg{width:100%;height:100%;object-fit:cover;display:block}
+.av-cal{background:#131C33}
+.av-st{background:#2E7A66}
+.av-self{background:linear-gradient(135deg,#27272A,#71717A)}
+.proof:hover .av{transform:translateY(-4px)}
+.proof:hover .av:nth-child(2){transition-delay:.04s}
+.proof:hover .av:nth-child(3){transition-delay:.08s}
+.proof:hover .av:nth-child(4){transition-delay:.12s}
+.proof:hover .av:nth-child(5){transition-delay:.16s}
+.about{margin-top:44px;max-width:680px;text-align:left;padding:20px 22px;border-radius:20px;background:color-mix(in srgb, var(--raise) 60%, transparent);border:1px solid var(--line);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:start;animation:fade .7s .64s ease both}
+.me{width:56px;height:56px;border-radius:50%;object-fit:cover;filter:grayscale(1) contrast(1.05);transition:filter .4s ease;border:2px solid var(--line)}
+.about:hover .me{filter:none}
+.about p{color:var(--soft)}
+.about p + p{margin-top:10px}
+.about strong{color:var(--ink);font-weight:600}
+
+/* faixa de ferramentas que passa sozinha */
+.marquee{position:relative;padding:8px 0 44px;animation:fade .7s .76s ease both}
+.marquee-title{text-align:center;font-size:.78rem;font-weight:650;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);margin-bottom:16px}
+.marquee-track{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.marquee-row{display:flex;width:max-content;animation:marquee 38s linear infinite}
+.marquee:hover .marquee-row{animation-play-state:paused}
+.marquee-row ul{display:flex;gap:40px;margin:0;padding:0 20px;list-style:none}
+.marquee-row li{display:inline-flex;align-items:center;gap:10px;font-weight:650;color:var(--soft);white-space:nowrap;transition:color .25s ease}
+.marquee-row li svg{width:26px;height:26px;fill:currentColor;transition:color .25s ease}
+.marquee-row li:hover{color:var(--ink)}
+.marquee-row li:hover svg{color:var(--c)}
+@keyframes marquee{to{transform:translateX(-50%)}}
+@media (max-width:640px){
+  .brand-name{display:none}
+  .hero{padding-block:40px 36px}
+  .badge{font-size:.8rem}
+  .badge-sep,.today{display:none}
+  .actions{width:100%}
+  .punch,.ghost{width:100%;justify-content:center}
+  .about{margin-top:32px;padding:16px}
+  .marquee-row ul{gap:28px}
+}
+@media (prefers-reduced-motion: reduce){
+  .marquee-row{width:auto;flex-wrap:wrap;justify-content:center}
+  .marquee-row ul[aria-hidden]{display:none}
+  .marquee-row ul{flex-wrap:wrap;justify-content:center}
+  .marquee-track{-webkit-mask-image:none;mask-image:none}
+}
 
 @keyframes rise{from{transform:translateY(100%);opacity:0}to{transform:none;opacity:1}}
 @keyframes roll{from{transform:translateY(100%);opacity:.2}to{transform:none;opacity:1}}
@@ -207,6 +262,41 @@ a{color:inherit}
 .stara b{font-weight:650}
 .stara span{color:var(--soft)}
 
+/* ---------- órbita dos projetos em volta do notebook ---------- */
+.show{border-top:1px solid var(--line);padding-top:72px;padding-bottom:80px}
+.show-head{text-align:center;max-width:760px;margin:0 auto}
+.show-head h2{font-size:clamp(2.8rem,8vw,5.6rem);font-weight:700;letter-spacing:-.03em}
+.show-head p{color:var(--soft);font-size:clamp(1rem,1.6vw,1.15rem);margin:12px auto 0;max-width:40ch}
+.orbit{--size:min(500px, calc(100vw - 120px));--node:64px;position:relative;width:var(--size);height:var(--size);margin:88px auto 0}
+.orbit-ring{position:absolute;inset:0;border-radius:50%;border:1px solid var(--line)}
+.orbit-ring::before{content:"";position:absolute;inset:33%;border-radius:50%;border:1px solid var(--line)}
+.orbit-ring::after{content:"";position:absolute;inset:-1px;border-radius:50%;background:conic-gradient(from 0deg, transparent 0 80%, color-mix(in srgb, var(--ink) 35%, transparent) 97%, transparent 100%);-webkit-mask:radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));mask:radial-gradient(farthest-side, transparent calc(100% - 1.5px), #000 calc(100% - 1px));animation:spin 6s linear infinite}
+.orbit-core{position:absolute;left:50%;top:50%;width:30%;aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle, color-mix(in srgb, var(--ink) 12%, transparent) 0%, transparent 70%)}
+.orbit-core svg{width:72%;height:auto;overflow:visible;filter:drop-shadow(0 12px 18px rgba(0,0,0,.35))}
+.core-body{animation:bob 3.2s ease-in-out infinite}
+.core-eyes{transform-box:fill-box;transform-origin:center;animation:core-blink 5s infinite}
+@keyframes core-blink{0%,46%,50%,100%{transform:none}48%{transform:scaleY(.12)}}
+.orbit-spin{position:absolute;inset:0;animation:spin 48s linear infinite}
+.orbit-nodes{list-style:none;margin:0;padding:0}
+.node{position:absolute;left:50%;top:50%;width:0;height:0;transform:rotate(var(--a)) translateX(calc(var(--size) / 2)) rotate(calc(-1 * var(--a)))}
+.node-in{position:absolute;left:0;top:0;transform:translate(-50%, calc(var(--node) / -2));display:flex;flex-direction:column;align-items:center;gap:10px}
+.node-rot{position:absolute;left:0;top:0;width:0;height:0;animation:spin 48s linear infinite reverse}
+.node-btn{width:var(--node);height:var(--node);padding:4px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);cursor:pointer;display:grid;place-items:center;box-shadow:0 0 0 6px color-mix(in srgb, var(--bg) 70%, transparent);transition:transform .25s cubic-bezier(.3,1.5,.5,1), border-color .25s ease, box-shadow .25s ease;animation:node-glow 10s ease-in-out infinite;animation-delay:calc(var(--d) * 2s)}
+.node-ico{width:100%;height:100%;border-radius:50%;overflow:hidden;display:block}
+.node-ico img,.node-ico svg{width:100%;height:100%;object-fit:cover;display:block}
+.node-name{font-size:.86rem;font-weight:650;color:var(--soft);white-space:nowrap;transition:color .25s ease}
+.node-btn:hover,.node-btn:focus-visible{transform:scale(1.14);border-color:var(--ink);box-shadow:0 0 0 6px color-mix(in srgb, var(--bg) 70%, transparent), 0 0 34px color-mix(in srgb, var(--ink) 30%, transparent)}
+.node-in:hover .node-name,.node-in:focus-within .node-name{color:var(--ink)}
+@keyframes node-glow{0%,16%,100%{box-shadow:0 0 0 6px color-mix(in srgb, var(--bg) 70%, transparent)}8%{box-shadow:0 0 0 6px color-mix(in srgb, var(--bg) 70%, transparent), 0 0 30px color-mix(in srgb, var(--ink) 28%, transparent);border-color:color-mix(in srgb, var(--ink) 60%, var(--line))}}
+@keyframes spin{to{transform:rotate(360deg)}}
+.orbit:hover .orbit-spin,.orbit:hover .node-rot,.orbit:focus-within .orbit-spin,.orbit:focus-within .node-rot{animation-play-state:paused}
+.orbit-hint{text-align:center;color:var(--soft);font-size:.92rem;margin-top:72px}
+@media (max-width:640px){
+  .orbit{--size:calc(100vw - 112px);--node:52px;margin-top:64px}
+  .node-name{font-size:.76rem}
+  .orbit-hint{margin-top:60px}
+}
+
 /* ---------- cartões dos projetos ---------- */
 .cards{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px;padding-bottom:96px}
 .card{grid-column:span 2;position:relative;display:flex;flex-direction:column;min-width:0;border-radius:22px;overflow:hidden;background:var(--raise);border:1px solid var(--line);transition:transform .35s cubic-bezier(.2,.75,.2,1), box-shadow .35s ease, border-color .35s ease}
@@ -276,7 +366,7 @@ html.sheet-open .buddy{z-index:31}
 .map-page a:hover{filter:brightness(1.18)}
 .map-page a.tiny{font-size:0}
 .map-view{position:absolute;left:0;right:0;border:2px solid #FFFFFF;border-radius:7px;box-shadow:0 0 0 2px var(--violet),0 0 0 9999px rgba(10,8,30,.42);pointer-events:none}
-.map-view span{position:absolute;right:4px;bottom:4px;font-size:.64rem;font-weight:700;padding:2px 7px;border-radius:999px;background:#FFFFFF;color:#17163A;white-space:nowrap}
+.map-view span{position:absolute;right:4px;bottom:4px;font-size:.64rem;font-weight:700;padding:2px 7px;border-radius:999px;background:#FFFFFF;color:#18181B;white-space:nowrap}
 .map figcaption{font-size:.86rem;color:var(--soft);margin-top:12px;text-align:center}
 
 /* ---------- stack ---------- */
@@ -295,7 +385,7 @@ html.sheet-open .buddy{z-index:31}
 
 /* ---------- contato ---------- */
 /* faixa final com cores fixas: turquesa para azul, igual nos dois temas */
-.end-band{position:relative;overflow:hidden;color:#FFFFFF;background:linear-gradient(120deg,#0A5E68 0%,#0D7884 30%,#1D4FC4 70%,#2A2FB0 100%);background-size:220% 220%;animation:sweep 16s ease-in-out infinite alternate;padding-bottom:calc(120px + env(safe-area-inset-bottom, 0px))}
+.end-band{position:relative;overflow:hidden;color:#FFFFFF;background:linear-gradient(120deg,#09090B 0%,#18181B 35%,#27272A 70%,#3F3F46 100%);background-size:220% 220%;animation:sweep 16s ease-in-out infinite alternate;padding-bottom:calc(120px + env(safe-area-inset-bottom, 0px))}
 @keyframes sweep{from{background-position:0% 40%}to{background-position:100% 60%}}
 .end{padding-block:96px 0}
 .end h2{font-size:clamp(2.6rem,7vw,5.2rem);font-weight:700;letter-spacing:-.03em;max-width:16ch;color:#FFFFFF}
@@ -310,7 +400,7 @@ html.sheet-open .buddy{z-index:31}
 .end .icon{width:58px;height:58px;border-radius:16px;color:#FFFFFF;background:rgba(255,255,255,.14);border-color:rgba(255,255,255,.28)}
 .end .icon svg{width:26px;height:26px}
 .end .icon:hover{background:#FFFFFF;border-color:#FFFFFF}
-.end .icon.gh:hover{color:#17163A}
+.end .icon.gh:hover{color:#18181B}
 .end .icon.in:hover{color:#0A66C2}
 .end .icon.wa:hover{color:#1DA851}
 .end :focus-visible{outline-color:#FFFFFF}
@@ -357,9 +447,9 @@ html.sheet-open .buddy{z-index:31}
 .bd-tool.on{opacity:1;transform:none}
 .buddy.hop .bd-btn{animation:hop .5s cubic-bezier(.3,1.6,.5,1)}
 @keyframes hop{30%{transform:translateY(-16px) rotate(-6deg)}60%{transform:translateY(0) rotate(4deg)}}
-.bubble{position:absolute;right:6px;bottom:calc(100% + 6px);width:max-content;max-width:min(230px, 70vw);padding:10px 14px;border-radius:16px 16px 4px 16px;background:#FFFFFF;color:#17163A;font-size:.88rem;font-weight:600;line-height:1.4;box-shadow:0 14px 30px -12px rgba(10,8,40,.45);transform-origin:90% 100%;transform:scale(.6);opacity:0;visibility:hidden;transition:transform .25s cubic-bezier(.3,1.5,.5,1), opacity .2s ease, visibility 0s .25s}
+.bubble{position:absolute;right:6px;bottom:calc(100% + 6px);width:max-content;max-width:min(230px, 70vw);padding:10px 14px;border-radius:16px 16px 4px 16px;background:#FFFFFF;color:#18181B;font-size:.88rem;font-weight:600;line-height:1.4;box-shadow:0 14px 30px -12px rgba(10,8,40,.45);transform-origin:90% 100%;transform:scale(.6);opacity:0;visibility:hidden;transition:transform .25s cubic-bezier(.3,1.5,.5,1), opacity .2s ease, visibility 0s .25s}
 .buddy.talk .bubble{transform:none;opacity:1;visibility:visible;transition:transform .3s cubic-bezier(.3,1.5,.5,1), opacity .2s ease}
-.bd-close{position:absolute;left:-6px;top:-6px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#2B2A55;color:#FFFFFF;font:inherit;font-size:.95rem;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s ease}
+.bd-close{position:absolute;left:-6px;top:-6px;width:26px;height:26px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:#27272A;color:#FFFFFF;font:inherit;font-size:.95rem;line-height:1;cursor:pointer;opacity:0;transition:opacity .2s ease}
 .buddy:hover .bd-close,.bd-close:focus-visible{opacity:1}
 @media (hover:none){.bd-close{opacity:.85}}
 .bd-call{display:none;width:48px;height:48px;margin-left:auto;border-radius:50%;border:1px solid var(--line);background:var(--raise);color:var(--ink);cursor:pointer;place-items:center;box-shadow:0 10px 24px -12px rgba(10,8,40,.5)}
@@ -428,153 +518,114 @@ html.sheet-open .buddy{z-index:31}
 <header class="hero-band" id="inicio">
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <canvas id="dots" aria-hidden="true"></canvas>
+<div class="topbar wrap">
+  <a class="brand" href="#inicio" aria-label="Andrei Barbosa, voltar ao início"><img class="brand-photo" src="img/andrei.jpg" alt="" width="40" height="40"></a>
+  <div class="socials">
+    <a class="icon gh" href="https://github.com/Andrei-spect" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a>
+    <a class="icon in" href="https://www.linkedin.com/in/andrei-barbosa-7ba99a22a" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg></a>
+    <a class="icon wa" href="https://wa.me/5554996389461" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
+  </div>
+</div>
 <div class="hero wrap">
-  <p class="today" id="today">Quarta-feira, 25 de novembro</p>
-  <div class="clock" id="clock" role="timer" aria-label="Hora atual">
-    <span class="slot" style="--i:0"><span>1</span></span><span class="slot" style="--i:1"><span>0</span></span><span class="sep">:</span><span class="slot" style="--i:2"><span>1</span></span><span class="slot" style="--i:3"><span>4</span></span><span class="sep sec">:</span><span class="slot sec" style="--i:4"><span>3</span></span><span class="slot sec" style="--i:5"><span>2</span></span>
+  <p class="badge"><span class="pulse" aria-hidden="true"></span><span>Disponível para freelas e vagas</span><span class="badge-sep" aria-hidden="true"></span><span class="today" id="today">Sexta-feira, 27 de novembro</span>
+    <span class="clock" id="clock" role="timer" aria-label="Hora atual"><span class="slot" style="--i:0"><span>1</span></span><span class="slot" style="--i:1"><span class="tick">9</span></span><span class="sep">:</span><span class="slot" style="--i:2"><span class="tick">3</span></span><span class="slot" style="--i:3"><span class="tick">8</span></span><span class="sep sec">:</span><span class="slot sec" style="--i:4"><span class="tick">1</span></span><span class="slot sec" style="--i:5"><span class="tick">8</span></span></span></p>
+  <h1>Andrei Barbosa</h1>
+  <p class="lede">Desenvolvedor. Transformo o seu problema em um app ou site.</p>
+  <div class="actions">
+    <button class="punch" id="punch" type="button"><span class="dot" aria-hidden="true"></span><span id="punch-label">Ponto batido, ver projetos</span></button>
+    <a class="ghost" href="https://wa.me/5554996389461" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg>Fale comigo</a>
   </div>
-  <div class="hero-grid">
+  <p class="punch-log" id="punch-log" aria-live="polite"></p>
+  <a class="proof" href="#projetos">
+    <span class="stack-av" aria-hidden="true">
+      <span class="av"><img src="img/pontoclick-icon.png" alt="" width="40" height="40"></span>
+      <span class="av"><img src="img/02_partida.jpg" alt="" width="40" height="40" style="object-position:62% 40%"></span>
+      <span class="av av-cal"><svg viewBox="0 0 40 40"><rect x="9" y="19" width="22" height="2.6" rx="1.3" fill="#E5C27A"/><polygon points="20,21 16.5,29 23.5,29" fill="#E5C27A"/><circle cx="11" cy="24" r="3" fill="#E5C27A" opacity=".6"/><circle cx="29" cy="24" r="3" fill="#E5C27A" opacity=".6"/></svg></span>
+      <span class="av av-st"><svg viewBox="0 0 40 40"><path d="M13 20.5 l5 5 l9 -10" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="av av-self"><svg viewBox="0 0 40 40"><rect x="10" y="12" width="20" height="13" rx="2.5" fill="#3F3F46"/><rect x="12" y="14" width="16" height="9" rx="1.5" fill="#0F0E26"/><circle cx="17" cy="18.5" r="1.4" fill="#FFFFFF"/><circle cx="23" cy="18.5" r="1.4" fill="#FFFFFF"/><path d="M8 25 H32 L30.5 28.5 H9.5 Z" fill="#52525B"/></svg></span>
+    </span>
+    <span class="proof-text"><b>5 projetos</b> no portfólio, do app ao jogo</span>
+  </a>
+  <div class="about">
+    <img class="me" src="img/andrei.jpg" alt="Foto de Andrei Barbosa" width="56" height="56">
     <div>
-      <h1>Andrei Barbosa</h1>
-      <p class="lede">Desenvolvedor. Transformo o seu problema em um app ou site.</p>
-      <div class="actions">
-        <button class="punch" id="punch" type="button"><span class="dot" aria-hidden="true"></span><span id="punch-label">Bater ponto e ver os projetos</span></button>
-        <div class="socials">
-          <a class="icon gh" href="https://github.com/Andrei-spect" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-gh"/></svg></a>
-          <a class="icon in" href="https://www.linkedin.com/in/andrei-barbosa-7ba99a22a" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-in"/></svg></a>
-          <a class="icon wa" href="https://wa.me/5554996389461" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#i-wa"/></svg></a>
-        </div>
-      </div>
-      <p class="punch-log" id="punch-log" aria-live="polite"></p>
-    </div>
-    <div class="about">
-      <img class="me" src="img/andrei.jpg" alt="Foto de Andrei Barbosa" width="56" height="56">
-      <div>
-        <p>Comecei pela curiosidade e fiquei pelo prazer de ver alguém usando algo que eu fiz.</p>
-        <p>Meus projetos nascem de gente próxima: o ponto de um amigo motorista, o trabalho da faculdade da minha namorada. Gosto de cuidar de tudo, do app à API, ao banco e ao deploy.</p>
-      </div>
+      <p>Sou estudante de Análise e Desenvolvimento de Sistemas e minha jornada na tecnologia começou pela curiosidade e pelo interesse em computadores e jogos. Com o tempo, descobri que poderia transformar esse interesse em profissão, e foi assim que surgiu minha vontade de me tornar desenvolvedor. Desde então, venho buscando aprender, evoluir e aperfeiçoar minhas habilidades, sempre encarando novos desafios como oportunidades de crescimento.</p>
+        <p>Meus projetos geralmente nascem de situações do dia a dia e de necessidades de pessoas próximas. Gosto de identificar problemas e buscar soluções por meio da tecnologia, desenvolvendo sites e aplicativos que possam facilitar a vida das pessoas. É um prazer ter você por aqui! Seja bem-vindo ao meu portfólio.</p>
     </div>
   </div>
+</div>
+<div class="marquee" aria-label="Ferramentas que eu uso">
+  <p class="marquee-title">Ferramentas que eu uso</p>
+  <div class="marquee-track" id="marquee"></div>
 </div>
 </header>
 
 <main>
   <section id="projetos">
-    <div class="wrap sec-intro">
-      <h2>Projetos</h2>
-      <p>Todos começaram com alguém que tinha um problema de verdade.</p>
+    <div class="wrap show" id="show">
+      <div class="show-head">
+        <h2>Projetos</h2>
+        <p>Todos começaram com alguém que tinha um problema de verdade.</p>
+      </div>
+      <div class="orbit">
+        <div class="orbit-ring" aria-hidden="true"></div>
+        <div class="orbit-core" aria-hidden="true">
+          <svg viewBox="0 0 120 112">
+            <g class="core-body">
+              <rect x="16" y="4" width="88" height="62" rx="10" fill="#3F3F46"/>
+              <rect x="22" y="10" width="76" height="50" rx="6" fill="#09090B"/>
+              <g class="core-eyes">
+                <ellipse cx="47" cy="33" rx="6" ry="7.5" fill="#FFFFFF"/>
+                <ellipse cx="73" cy="33" rx="6" ry="7.5" fill="#FFFFFF"/>
+                <circle cx="47" cy="34" r="3.3" fill="#09090B"/>
+                <circle cx="73" cy="34" r="3.3" fill="#09090B"/>
+              </g>
+              <path d="M53 46 Q60 52.5 67 46" stroke="#F2AC86" stroke-width="3" fill="none" stroke-linecap="round"/>
+              <rect x="14" y="64" width="92" height="5" rx="2.5" fill="#27272A"/>
+              <path d="M8 68 H112 L106 85 Q104.5 90 99 90 H21 Q15.5 90 14 85 Z" fill="#52525B"/>
+              <rect x="22" y="72" width="76" height="3" rx="1.5" fill="#71717A"/>
+              <rect x="22" y="77" width="76" height="3" rx="1.5" fill="#71717A"/>
+            </g>
+          </svg>
+        </div>
+        <div class="orbit-spin">
+          <ul class="orbit-nodes">
+            <li class="node" style="--a:-90deg;--d:0">
+              <div class="node-rot"><div class="node-in">
+                <button class="node-btn" type="button" data-open="pc" aria-label="Abrir o projeto PontoClick"><span class="node-ico"><img src="img/pontoclick-icon.png" alt="" width="60" height="60"></span></button>
+                <span class="node-name">PontoClick</span>
+              </div></div>
+            </li>
+            <li class="node" style="--a:-18deg;--d:1">
+              <div class="node-rot"><div class="node-in">
+                <button class="node-btn" type="button" data-open="lk" aria-label="Abrir o projeto Lightkeeper"><span class="node-ico"><img src="img/02_partida.jpg" alt="" width="60" height="60" style="object-position:62% 40%"></span></button>
+                <span class="node-name">Lightkeeper</span>
+              </div></div>
+            </li>
+            <li class="node" style="--a:54deg;--d:2">
+              <div class="node-rot"><div class="node-in">
+                <button class="node-btn" type="button" data-open="cal" aria-label="Abrir o projeto Calibrar"><span class="node-ico"><svg viewBox="0 0 40 40" style="background:#131C33"><rect x="9" y="19" width="22" height="2.6" rx="1.3" fill="#E5C27A"/><polygon points="20,21 16.5,29 23.5,29" fill="#E5C27A"/><circle cx="11" cy="24" r="3" fill="#E5C27A" opacity=".6"/><circle cx="29" cy="24" r="3" fill="#E5C27A" opacity=".6"/></svg></span></button>
+                <span class="node-name">Calibrar</span>
+              </div></div>
+            </li>
+            <li class="node" style="--a:126deg;--d:3">
+              <div class="node-rot"><div class="node-in">
+                <button class="node-btn" type="button" data-open="st" aria-label="Abrir o projeto Desafio Stara"><span class="node-ico"><svg viewBox="0 0 40 40" style="background:#2E7A66"><path d="M13 20.5 l5 5 l9 -10" stroke="#FFFFFF" stroke-width="3.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></span></button>
+                <span class="node-name">Desafio Stara</span>
+              </div></div>
+            </li>
+            <li class="node" style="--a:198deg;--d:4">
+              <div class="node-rot"><div class="node-in">
+                <button class="node-btn" type="button" data-open="self" aria-label="Abrir o projeto Este portfólio"><span class="node-ico"><svg viewBox="0 0 40 40" style="background:linear-gradient(135deg,#27272A,#71717A)"><rect x="10" y="12" width="20" height="13" rx="2.5" fill="#3F3F46"/><rect x="12" y="14" width="16" height="9" rx="1.5" fill="#18181B"/><circle cx="17" cy="18.5" r="1.4" fill="#FFFFFF"/><circle cx="23" cy="18.5" r="1.4" fill="#FFFFFF"/><path d="M8 25 H32 L30.5 28.5 H9.5 Z" fill="#52525B"/></svg></span></button>
+                <span class="node-name">Este portfólio</span>
+              </div></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <p class="orbit-hint">Toque num projeto para ver os detalhes.</p>
     </div>
 
-    <div class="wrap cards">
-      <article class="card" style="--acc:#1E8E4E;--acc-ink:#FFFFFF">
-        <div class="cover" aria-hidden="true">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
-            <defs><linearGradient id="cv-pc-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3F49C9"/><stop offset="1" stop-color="#1E9A57"/></linearGradient><clipPath id="cv-pc-c"><rect x="26" y="26" width="40" height="40" rx="10"/></clipPath></defs>
-            <rect width="320" height="200" fill="url(#cv-pc-g)"/>
-            <circle cx="262" cy="40" r="70" fill="#FFFFFF" opacity=".07"/>
-            <image href="img/pontoclick-icon.png" x="26" y="26" width="40" height="40" clip-path="url(#cv-pc-c)"/>
-            <g class="cv-float">
-              <rect x="114" y="24" width="92" height="190" rx="18" fill="#08080C" stroke="#26252F" stroke-width="5"/>
-              <rect x="126" y="40" width="30" height="8" rx="4" fill="#1C1C24"/><circle cx="131" cy="44" r="2" fill="#22A35A"/>
-              <text x="128" y="78" font-size="24" font-weight="700" fill="#FFFFFF">10:14</text>
-              <rect x="126" y="88" width="68" height="18" rx="6" fill="#1C1C24"/>
-              <rect x="126" y="114" width="68" height="20" rx="8" fill="#22A35A"/>
-              <text x="160" y="127.5" font-size="8" font-weight="700" fill="#FFFFFF" text-anchor="middle">Bater ponto</text>
-              <rect x="126" y="142" width="68" height="34" rx="6" fill="#1C1C24"/>
-              <rect x="132" y="162" width="56" height="4" rx="2" fill="#2A2A34"/><rect x="132" y="162" width="30" height="4" rx="2" fill="#6A62F0"/>
-            </g>
-          </svg>
-        </div>
-        <div class="card-body">
-          <p class="card-tag">App em produção</p>
-          <h3>PontoClick</h3>
-          <p class="card-desc">App de ponto gratuito, pensado para o funcionário, que funciona até sem internet.</p>
-          <button class="card-btn" type="button" data-open="pc">Ver projeto</button>
-        </div>
-      </article>
-
-      <article class="card" style="--acc:#F3C969;--acc-ink:#1A1406">
-        <div class="cover cover-lk" aria-hidden="true"><img src="img/02_partida.jpg" alt="" width="1456" height="819" loading="lazy"></div>
-        <div class="card-body">
-          <p class="card-tag">Jogo em Unity</p>
-          <h3>Lightkeeper</h3>
-          <p class="card-desc">Tower Defense 2D em que torres de luz defendem um farol das criaturas da sombra.</p>
-          <button class="card-btn" type="button" data-open="lk">Ver projeto</button>
-        </div>
-      </article>
-
-      <article class="card" style="--acc:#E5C27A;--acc-ink:#131C33">
-        <div class="cover" aria-hidden="true">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
-            <defs><radialGradient id="cv-cal-g" cx="50%" cy="35%" r="70%"><stop offset="0" stop-color="#2B3A63"/><stop offset="1" stop-color="#131C33"/></radialGradient></defs>
-            <rect width="320" height="200" fill="url(#cv-cal-g)"/>
-            <text x="160" y="92" font-size="46" font-weight="600" fill="#E5C27A" text-anchor="middle">0,00</text>
-            <text x="160" y="112" font-size="11" fill="#9AA6C2" text-anchor="middle">g de desvio</text>
-            <g class="cv-beam"><rect x="88" y="134" width="144" height="5" rx="2.5" fill="#E5C27A"/><circle cx="92" cy="146" r="7" fill="#E5C27A" opacity=".6"/><circle cx="228" cy="146" r="7" fill="#E5C27A" opacity=".6"/></g>
-            <polygon points="160,138 151,160 169,160" fill="#E5C27A"/>
-          </svg>
-        </div>
-        <div class="card-body">
-          <p class="card-tag">Site no ar</p>
-          <h3>Calibrar</h3>
-          <p class="card-desc">Confere a prescrição antes de ela ir para a farmácia de manipulação e bloqueia o envio se algo estiver errado.</p>
-          <button class="card-btn" type="button" data-open="cal">Ver projeto</button>
-        </div>
-      </article>
-
-      <article class="card" style="--acc:#3CC8A8;--acc-ink:#0B2A22">
-        <div class="cover" aria-hidden="true">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
-            <defs><linearGradient id="cv-st-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#173A35"/><stop offset="1" stop-color="#2E7A66"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#cv-st-g)"/>
-            <g class="cv-float">
-              <rect x="108" y="30" width="104" height="160" rx="12" fill="#F3F2F9"/>
-              <rect x="138" y="22" width="44" height="16" rx="6" fill="#5C5A7E"/>
-              <g class="cv-check"><circle cx="128" cy="64" r="7" fill="#1E9A57"/><path d="M124.5 64 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="61" width="54" height="6" rx="3" fill="#C9C7DD"/></g>
-              <g class="cv-check"><circle cx="128" cy="90" r="7" fill="#1E9A57"/><path d="M124.5 90 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="87" width="44" height="6" rx="3" fill="#C9C7DD"/></g>
-              <g class="cv-check"><circle cx="128" cy="116" r="7" fill="#1E9A57"/><path d="M124.5 116 l2.5 2.5 l4.5 -5" stroke="#FFFFFF" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/><rect x="142" y="113" width="50" height="6" rx="3" fill="#C9C7DD"/></g>
-              <circle cx="128" cy="142" r="6.5" fill="none" stroke="#9A98B8" stroke-width="2"/><rect x="142" y="139" width="38" height="6" rx="3" fill="#C9C7DD"/>
-              <rect x="122" y="160" width="76" height="16" rx="8" fill="#AE5A33"/>
-            </g>
-          </svg>
-        </div>
-        <div class="card-body">
-          <p class="card-tag">UX em equipe</p>
-          <h3>Desafio Stara</h3>
-          <p class="card-desc">Uma experiência digital para a inspeção de qualidade no chão de fábrica, no lugar de papel e planilha.</p>
-          <button class="card-btn" type="button" data-open="st">Ver projeto</button>
-        </div>
-      </article>
-
-      <article class="card" style="--acc:#5351F3;--acc-ink:#FFFFFF">
-        <div class="cover" aria-hidden="true">
-          <svg viewBox="0 0 320 200" preserveAspectRatio="xMidYMid slice">
-            <defs><linearGradient id="cv-self-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4846E3"/><stop offset="1" stop-color="#1B9AA3"/></linearGradient></defs>
-            <rect width="320" height="200" fill="url(#cv-self-g)"/>
-            <rect x="46" y="30" width="200" height="136" rx="12" fill="#17163A"/>
-            <rect x="46" y="30" width="200" height="18" rx="12" fill="#2A2960"/><rect x="46" y="40" width="200" height="8" fill="#2A2960"/>
-            <circle cx="58" cy="39" r="3" fill="#F2AC86"/><circle cx="68" cy="39" r="3" fill="#E5C27A"/><circle cx="78" cy="39" r="3" fill="#3CC8A8"/>
-            <rect x="62" y="62" width="96" height="14" rx="4" fill="#FFFFFF"/>
-            <rect x="62" y="84" width="124" height="6" rx="3" fill="#8E8CC0"/>
-            <rect x="62" y="96" width="100" height="6" rx="3" fill="#8E8CC0"/>
-            <rect x="62" y="114" width="56" height="16" rx="8" fill="#F08A3C"/>
-            <g class="cv-float">
-              <rect x="206" y="104" width="76" height="52" rx="8" fill="#3A3878"/>
-              <rect x="212" y="110" width="64" height="40" rx="5" fill="#0F0E26"/>
-              <ellipse cx="233" cy="128" rx="5" ry="6" fill="#FFFFFF"/><ellipse cx="255" cy="128" rx="5" ry="6" fill="#FFFFFF"/>
-              <path d="M238 139 Q244 144 250 139" stroke="#F2AC86" stroke-width="2.5" fill="none" stroke-linecap="round"/>
-              <path d="M198 156 H290 L285 168 H203 Z" fill="#4E4C98"/>
-            </g>
-          </svg>
-        </div>
-        <div class="card-body">
-          <p class="card-tag">Site pessoal</p>
-          <h3>Este portfólio</h3>
-          <p class="card-desc">A página que você está vendo, com demonstrações que dá para tocar e um notebook que acompanha a visita.</p>
-          <button class="card-btn" type="button" data-open="self">Ver projeto</button>
-        </div>
-      </article>
-    </div>
   </section>
 
   <section id="stack" class="band-tools">
@@ -801,17 +852,17 @@ html.sheet-open .buddy{z-index:31}
   <button class="bd-btn" id="bd-btn" type="button" aria-label="Notebook do Andrei. Clique para ele falar.">
     <svg viewBox="0 0 120 112" aria-hidden="true">
       <defs>
-        <radialGradient id="bd-glow" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#5351F3" stop-opacity=".45"/><stop offset="1" stop-color="#5351F3" stop-opacity="0"/></radialGradient>
+        <radialGradient id="bd-glow" cx="50%" cy="40%" r="65%"><stop offset="0" stop-color="#A1A1AA" stop-opacity=".45"/><stop offset="1" stop-color="#A1A1AA" stop-opacity="0"/></radialGradient>
         <clipPath id="bd-clip"><rect x="22" y="10" width="76" height="50" rx="6"/></clipPath>
       </defs>
       <ellipse cx="60" cy="108" rx="32" ry="3.5" fill="rgba(10,8,40,.28)"/>
-      <g class="bd-leg bd-leg-l"><rect x="38" y="86" width="7" height="18" rx="3.5" fill="#2B2A55"/><ellipse cx="40.5" cy="104" rx="7" ry="3.6" fill="#F2AC86"/></g>
-      <g class="bd-leg bd-leg-r"><rect x="75" y="86" width="7" height="18" rx="3.5" fill="#2B2A55"/><ellipse cx="79.5" cy="104" rx="7" ry="3.6" fill="#F2AC86"/></g>
+      <g class="bd-leg bd-leg-l"><rect x="38" y="86" width="7" height="18" rx="3.5" fill="#27272A"/><ellipse cx="40.5" cy="104" rx="7" ry="3.6" fill="#F2AC86"/></g>
+      <g class="bd-leg bd-leg-r"><rect x="75" y="86" width="7" height="18" rx="3.5" fill="#27272A"/><ellipse cx="79.5" cy="104" rx="7" ry="3.6" fill="#F2AC86"/></g>
       <g class="bd-body">
-        <rect x="16" y="4" width="88" height="62" rx="10" fill="#3A3878"/>
+        <rect x="16" y="4" width="88" height="62" rx="10" fill="#3F3F46"/>
         <rect x="22" y="10" width="76" height="50" rx="6" fill="#0F0E26"/>
         <rect x="22" y="10" width="76" height="50" rx="6" fill="url(#bd-glow)"/>
-        <circle cx="60" cy="7" r="1.3" fill="#7C7AC8"/>
+        <circle cx="60" cy="7" r="1.3" fill="#A1A1AA"/>
         <g class="bd-face">
           <g class="bd-eyes">
             <ellipse cx="47" cy="33" rx="6" ry="7.5" fill="#FFFFFF"/>
@@ -872,27 +923,27 @@ html.sheet-open .buddy{z-index:31}
           </g>
           <!-- Este portfólio: a própria página, com um notebook mini dentro -->
           <g class="bd-app bd-app-self">
-            <rect x="22" y="10" width="76" height="50" fill="#17163A"/>
-            <rect x="22" y="10" width="76" height="6" fill="#2A2960"/>
+            <rect x="22" y="10" width="76" height="50" fill="#18181B"/>
+            <rect x="22" y="10" width="76" height="6" fill="#27272A"/>
             <circle cx="26" cy="13" r="1" fill="#F2AC86"/><circle cx="29.5" cy="13" r="1" fill="#E5C27A"/><circle cx="33" cy="13" r="1" fill="#3CC8A8"/>
             <rect x="27" y="21" width="34" height="5" rx="1.5" fill="#FFFFFF"/>
-            <rect x="27" y="29" width="42" height="2.4" rx="1.2" fill="#8E8CC0"/>
-            <rect x="27" y="33.5" width="34" height="2.4" rx="1.2" fill="#8E8CC0"/>
+            <rect x="27" y="29" width="42" height="2.4" rx="1.2" fill="#71717A"/>
+            <rect x="27" y="33.5" width="34" height="2.4" rx="1.2" fill="#71717A"/>
             <rect x="27" y="41" width="20" height="6" rx="3" fill="#F08A3C"/>
             <g class="bd-mini">
-              <rect x="77" y="38" width="16" height="11" rx="2" fill="#3A3878"/>
+              <rect x="77" y="38" width="16" height="11" rx="2" fill="#3F3F46"/>
               <rect x="78.5" y="39.5" width="13" height="8" rx="1" fill="#0F0E26"/>
               <circle cx="82.5" cy="43.3" r="1.2" fill="#FFFFFF"/><circle cx="87.5" cy="43.3" r="1.2" fill="#FFFFFF"/>
-              <path d="M75 49 H95 L94 52 H76 Z" fill="#4E4C98"/>
+              <path d="M75 49 H95 L94 52 H76 Z" fill="#52525B"/>
             </g>
           </g>
           <rect class="bd-flash" x="22" y="10" width="76" height="50" fill="#FFFFFF"/>
         </g>
-        <rect x="14" y="64" width="92" height="5" rx="2.5" fill="#2B2A55"/>
-        <path d="M8 68 H112 L106 85 Q104.5 90 99 90 H21 Q15.5 90 14 85 Z" fill="#4E4C98"/>
-        <rect x="22" y="72" width="76" height="3" rx="1.5" fill="#6B69B8"/>
-        <rect x="22" y="77" width="76" height="3" rx="1.5" fill="#6B69B8"/>
-        <rect x="47" y="82" width="26" height="4" rx="2" fill="#5D5BAA"/>
+        <rect x="14" y="64" width="92" height="5" rx="2.5" fill="#27272A"/>
+        <path d="M8 68 H112 L106 85 Q104.5 90 99 90 H21 Q15.5 90 14 85 Z" fill="#52525B"/>
+        <rect x="22" y="72" width="76" height="3" rx="1.5" fill="#71717A"/>
+        <rect x="22" y="77" width="76" height="3" rx="1.5" fill="#71717A"/>
+        <rect x="47" y="82" width="26" height="4" rx="2" fill="#63636B"/>
       </g>
     </svg>
   </button>
@@ -912,6 +963,17 @@ html.sheet-open .buddy{z-index:31}
 (function(){
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   var pad = function(n){ return String(n).padStart(2,'0'); };
+
+  /* faixa do topo com as ferramentas (copiadas da seção Ferramentas, duas vezes para o loop não ter emenda) */
+  (function(){
+    var track = document.getElementById('marquee');
+    if (!track) return;
+    var items = Array.prototype.map.call(document.querySelectorAll('#tools .tool'), function(t){
+      var use = t.querySelector('use');
+      return '<li style="--c:' + t.style.getPropertyValue('--c') + '"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="' + use.getAttribute('href') + '"/></svg>' + t.querySelector('span').textContent + '</li>';
+    }).join('');
+    track.innerHTML = '<div class="marquee-row"><ul>' + items + '</ul><ul aria-hidden="true">' + items + '</ul></div>';
+  })();
 
   /* relógio do topo */
   var slots = Array.prototype.slice.call(document.querySelectorAll('#clock .slot'));
@@ -1347,10 +1409,10 @@ html.sheet-open .buddy{z-index:31}
     var map = document.getElementById('map-page');
     if (!map) return;
     var parts = [
-      ['Início', '#inicio', 'linear-gradient(135deg,#5351F3,#8A5BD6)'],
-      ['Projetos', '#projetos', 'linear-gradient(135deg,#1E9A57,#3F49C9 40%,#8A6A35 75%,#1B9AA3)'],
-      ['Ferramentas', '#stack', 'linear-gradient(135deg,#2A2960,#1B6F78)'],
-      ['Contato', '#contato', 'linear-gradient(120deg,#0D7884,#2A2FB0)']
+      ['Início', '#inicio', 'linear-gradient(135deg,#3F3F46,#52525B)'],
+      ['Projetos', '#projetos', 'linear-gradient(135deg,#52525B,#71717A)'],
+      ['Ferramentas', '#stack', 'linear-gradient(135deg,#3F3F46,#27272A)'],
+      ['Contato', '#contato', 'linear-gradient(120deg,#27272A,#18181B)']
     ].map(function(p){
       var el = document.querySelector(p[1]);
       if (!el) return null;
